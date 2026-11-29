@@ -91,12 +91,15 @@ public final class CurrencyList extends AbstractList<Currency>
     @Override
     public CurrencyList subList(final int from,
                                 final int to) {
-        return 0 == from && this.size() == to ?
-            this :
-            this.replaceCurrencies(
-                this.list.subList(
-                    from,
-                    to
+        return (CurrencyList)
+            this.subListMaybeSame(
+                from,
+                to,
+                () -> this.replaceCurrencies(
+                    this.list.subList(
+                        from,
+                        to
+                    )
                 )
             );
     }
