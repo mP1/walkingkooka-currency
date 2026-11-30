@@ -23,9 +23,6 @@ import walkingkooka.HashCodeEqualsDefinedTesting2;
 import walkingkooka.ToStringTesting;
 import walkingkooka.reflect.PublicClassTesting;
 
-import java.util.Currency;
-import java.util.Optional;
-
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
 public final class OptionalCurrencyTest implements PublicClassTesting<OptionalCurrency>,
@@ -33,10 +30,6 @@ public final class OptionalCurrencyTest implements PublicClassTesting<OptionalCu
     ToStringTesting,
     CanBeEmptyTesting,
     HasOptionalCurrencyTesting {
-
-    private final static Optional<Currency> CURRENCY = Optional.of(
-        Currency.getInstance("AUD")
-    );
 
     // with.............................................................................................................
 
@@ -53,17 +46,13 @@ public final class OptionalCurrencyTest implements PublicClassTesting<OptionalCu
     @Test
     public void testEqualsDifferent() {
         this.checkNotEquals(
-            OptionalCurrency.with(
-                Optional.of(
-                    Currency.getInstance("NZD")
-                )
-            )
+            OptionalCurrency.with(OPTIONAL_DIFFERENT_CURRENCY)
         );
     }
 
     @Override
     public OptionalCurrency createObject() {
-        return OptionalCurrency.with(CURRENCY);
+        return OptionalCurrency.with(OPTIONAL_CURRENCY);
     }
 
     // toString.........................................................................................................
