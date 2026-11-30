@@ -21,15 +21,14 @@ import org.junit.jupiter.api.Test;
 import walkingkooka.CanBeEmptyTesting;
 import walkingkooka.HashCodeEqualsDefinedTesting2;
 import walkingkooka.ToStringTesting;
-import walkingkooka.reflect.ClassTesting;
-import walkingkooka.reflect.JavaVisibility;
+import walkingkooka.reflect.PublicClassTesting;
 
 import java.util.Currency;
 import java.util.Optional;
 
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-public final class OptionalCurrencyTest implements ClassTesting<OptionalCurrency>,
+public final class OptionalCurrencyTest implements PublicClassTesting<OptionalCurrency>,
     HashCodeEqualsDefinedTesting2<OptionalCurrency>,
     ToStringTesting,
     CanBeEmptyTesting,
@@ -108,10 +107,5 @@ public final class OptionalCurrencyTest implements ClassTesting<OptionalCurrency
     @Override
     public Class<OptionalCurrency> type() {
         return OptionalCurrency.class;
-    }
-
-    @Override
-    public JavaVisibility typeVisibility() {
-        return JavaVisibility.PUBLIC;
     }
 }
