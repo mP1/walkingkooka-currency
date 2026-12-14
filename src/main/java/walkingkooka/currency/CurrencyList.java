@@ -18,7 +18,7 @@
 package walkingkooka.currency;
 
 import walkingkooka.collect.list.CsvStringList;
-import walkingkooka.collect.list.HasCsvStringListTsvStringList;
+import walkingkooka.collect.list.HasCsvStringListPipeStringListSemiColonStringListTsvStringList;
 import walkingkooka.collect.list.ImmutableListDefaults;
 import walkingkooka.collect.list.Lists;
 import walkingkooka.collect.list.StringLikeList;
@@ -39,7 +39,7 @@ import java.util.stream.Collectors;
  */
 public final class CurrencyList extends AbstractList<Currency>
     implements ImmutableListDefaults<CurrencyList, Currency>,
-    HasCsvStringListTsvStringList,
+    HasCsvStringListPipeStringListSemiColonStringListTsvStringList,
     HasMultiLineText {
 
     public final static CurrencyList EMPTY = new CurrencyList(Lists.empty());
