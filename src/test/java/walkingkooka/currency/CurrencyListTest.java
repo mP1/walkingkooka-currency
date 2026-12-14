@@ -208,7 +208,7 @@ public final class CurrencyListTest implements ImmutableListTesting<CurrencyList
     }
 
     @Override
-    public CurrencyList createHasCsvStringListTsvStringList() {
+    public CurrencyList createHasCsvStringListPipeStringListSemiColonStringListTsvStringList() {
         return this.createList();
     }
 
