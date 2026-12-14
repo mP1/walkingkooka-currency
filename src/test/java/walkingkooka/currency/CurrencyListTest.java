@@ -19,7 +19,7 @@ package walkingkooka.currency;
 
 import org.junit.jupiter.api.Test;
 import walkingkooka.HashCodeEqualsDefinedTesting2;
-import walkingkooka.collect.list.HasCsvStringListTsvStringListTesting2;
+import walkingkooka.collect.list.HasCsvStringListPipeStringListSemiColonStringListTsvStringListTesting2;
 import walkingkooka.collect.list.ImmutableListTesting;
 import walkingkooka.collect.list.Lists;
 import walkingkooka.collect.list.StringLikeList;
@@ -32,7 +32,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 
 public final class CurrencyListTest implements ImmutableListTesting<CurrencyList, Currency>,
     HasCurrencyTesting,
-    HasCsvStringListTsvStringListTesting2<CurrencyList>,
+    HasCsvStringListPipeStringListSemiColonStringListTsvStringListTesting2<CurrencyList>,
     HashCodeEqualsDefinedTesting2<CurrencyList> {
 
     @Test
