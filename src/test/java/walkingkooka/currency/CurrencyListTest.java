@@ -233,6 +233,30 @@ public final class CurrencyListTest implements ImmutableListTesting<CurrencyList
         );
     }
 
+    // HasPipeStringList.................................................................................................
+
+    @Test
+    public void testPipeStringList() {
+        this.pipeStringListAndCheck(
+            CurrencyList.EMPTY.concat(CURRENCY)
+                .concat(null)
+                .concat(DIFFERENT_CURRENCY),
+            "AUD||NZD"
+        );
+    }
+
+    // HasSemiColonStringList...........................................................................................
+
+    @Test
+    public void testSemiColonStringList() {
+        this.semiColonStringListAndCheck(
+            CurrencyList.EMPTY.concat(CURRENCY)
+                .concat(null)
+                .concat(DIFFERENT_CURRENCY),
+            "AUD;;NZD"
+        );
+    }
+    
     // HasTsvStringList.................................................................................................
 
     @Test
