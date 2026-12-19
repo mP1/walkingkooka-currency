@@ -32,7 +32,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 
 public final class CurrencyListTest implements ImmutableListTesting<CurrencyList, Currency>,
     HasCurrencyTesting,
-    HasCsvStringListPipeStringListSemiColonStringListTsvStringListTesting2<CurrencyList>,
+    HasCsvStringListPipeStringListSemiColonStringListTsvStringListTesting2<CurrencyList, Currency>,
     HashCodeEqualsDefinedTesting2<CurrencyList> {
 
     @Test
