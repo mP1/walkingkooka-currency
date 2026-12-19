@@ -39,7 +39,7 @@ import java.util.stream.Collectors;
  */
 public final class CurrencyList extends AbstractList<Currency>
     implements ImmutableListDefaults<CurrencyList, Currency>,
-    HasCsvStringListPipeStringListSemiColonStringListTsvStringList<Currency>,
+    HasCsvStringListPipeStringListSemiColonStringListTsvStringList,
     HasMultiLineText {
 
     public final static CurrencyList EMPTY = new CurrencyList(Lists.empty());
