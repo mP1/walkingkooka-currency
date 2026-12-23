@@ -24,9 +24,6 @@ import walkingkooka.collect.list.ImmutableListDefaults;
 import walkingkooka.collect.list.Lists;
 import walkingkooka.collect.list.StringLikeList;
 import walkingkooka.text.CharSequences;
-import walkingkooka.text.HasMultiLineText;
-import walkingkooka.text.MultiLineText;
-import walkingkooka.text.TextContext;
 
 import java.util.AbstractList;
 import java.util.Collection;
@@ -40,8 +37,7 @@ import java.util.stream.Collectors;
  */
 public final class CurrencyList extends AbstractList<Currency>
     implements ImmutableListDefaults<CurrencyList, Currency>,
-    HasCsvStringListPipeStringListSemiColonStringListTsvStringList,
-    HasMultiLineText {
+    HasCsvStringListPipeStringListSemiColonStringListTsvStringList {
 
     public final static CurrencyList EMPTY = new CurrencyList(Lists.empty());
 
@@ -133,12 +129,5 @@ public final class CurrencyList extends AbstractList<Currency>
                             currency.getCurrencyCode()
                     ).collect(Collectors.toList())
             );
-    }
-
-    // HasMultiLineText.................................................................................................
-
-    @Override
-    public MultiLineText multiLineText(final TextContext textContext) {
-        return null;
     }
 }
